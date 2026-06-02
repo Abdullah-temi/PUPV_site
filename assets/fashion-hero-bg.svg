@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Fashionable PUPV hero background</title>
+  <desc id="desc">A stylish fashion collage with dresses, abayas, office suits, native wear, fabric swatches, and runway lighting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#11131a"/>
+      <stop offset=".42" stop-color="#185a7d"/>
+      <stop offset=".72" stop-color="#dff4ff"/>
+      <stop offset="1" stop-color="#ffe1ee"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="74%" cy="28%" r="42%">
+      <stop offset="0" stop-color="#ffe1ee" stop-opacity=".9"/>
+      <stop offset=".42" stop-color="#d76595" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#d76595" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="92%" cy="76%" r="44%">
+      <stop offset="0" stop-color="#dff4ff" stop-opacity=".9"/>
+      <stop offset=".46" stop-color="#58aee0" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#58aee0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stitch" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 21h12M30 21h12" stroke="#fff" stroke-opacity=".16" stroke-width="3" stroke-linecap="round"/>
+      <path d="M21 0v12M21 30v12" stroke="#fff" stroke-opacity=".08" stroke-width="2" stroke-linecap="round"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="18" flood-color="#000" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#stitch)" opacity=".8"/>
+  <rect width="1600" height="1000" fill="url(#glowPink)"/>
+  <rect width="1600" height="1000" fill="url(#glowBlue)"/>
+
+  <path d="M0 782c226-104 404-92 600-18 246 92 514 84 1000-118v354H0Z" fill="#101216" opacity=".42"/>
+  <path d="M700 0 1600 0 1600 1000 860 1000c-70-190-68-394 8-612C920 240 888 92 700 0Z" fill="#fff" opacity=".09"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".72">
+    <path d="M1048 118h346" stroke="#fff" stroke-opacity=".42" stroke-width="10"/>
+    <path d="M1120 166h222" stroke="#fff" stroke-opacity=".28" stroke-width="10"/>
+    <path d="M1144 846h276" stroke="#fff" stroke-opacity=".28" stroke-width="12"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="944" cy="238" r="48" fill="#8e5f49"/>
+    <path d="M886 298c36-54 82-54 118 0l-28 146 104 250H810l104-250-28-146Z" fill="#d76595"/>
+    <path d="M896 346h98" stroke="#fff" stroke-width="12"/>
+    <path d="M944 306v388" stroke="#fff" stroke-opacity=".34" stroke-width="8"/>
+    <path d="M858 506h172" stroke="#e7a94d" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="1224" cy="210" r="50" fill="#a66f50"/>
+    <path d="M1152 276c44-62 100-62 144 0 48 122 60 274 76 452h-364c16-178 28-330 76-452Z" fill="#101216"/>
+    <path d="M1152 276c44 54 100 54 144 0" fill="none" stroke="#dff4ff" stroke-width="16"/>
+    <path d="M1224 296v432" stroke="#ffe1ee" stroke-opacity=".46" stroke-width="9"/>
+    <path d="M1118 476c70 42 142 42 212 0" fill="none" stroke="#d76595" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="1452" cy="268" r="42" fill="#8d5f46"/>
+    <path d="M1376 330h152l58 346h-268l58-346Z" fill="#2f91c7"/>
+    <path d="M1404 330h96v346h-96Z" fill="#fff"/>
+    <path d="M1404 416h96" stroke="#d76595" stroke-width="14"/>
+    <path d="M1452 330v346" stroke="#101216" stroke-opacity=".16" stroke-width="8"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="740" cy="260" r="44" fill="#a76f50"/>
+    <path d="M660 334c34-78 126-78 160 0l52 346H608l52-346Z" fill="#dff4ff"/>
+    <path d="M684 390h112v290H684Z" fill="#2f77ba"/>
+    <path d="M740 334v346" stroke="#fff" stroke-opacity=".46" stroke-width="8"/>
+    <path d="M686 444h108" stroke="#e7a94d" stroke-width="12"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M1090 772c86-62 188-62 306 0" stroke="#fff" stroke-opacity=".58" stroke-width="22"/>
+    <path d="M728 748c64-46 142-46 234 0" stroke="#fff" stroke-opacity=".4" stroke-width="18"/>
+  </g>
+
+  <g opacity=".92">
+    <rect x="1110" y="742" width="96" height="86" rx="14" fill="#ffe1ee"/>
+    <rect x="1218" y="742" width="96" height="86" rx="14" fill="#dff4ff"/>
+    <rect x="1326" y="742" width="96" height="86" rx="14" fill="#d76595"/>
+    <path d="M1110 774h312" stroke="#101216" stroke-opacity=".24" stroke-width="7"/>
+    <path d="M1158 742v86M1266 742v86M1374 742v86" stroke="#101216" stroke-opacity=".16" stroke-width="5"/>
+  </g>
+</svg>

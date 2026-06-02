@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Pastel PUPV uniform hero illustration</title>
+  <desc id="desc">Pink and sky blue tailored uniforms on dress forms with soft draped fabric.</desc>
+  <defs>
+    <linearGradient id="blueBg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dff4ff"/>
+      <stop offset=".6" stop-color="#a9d9f5"/>
+      <stop offset="1" stop-color="#69b8e5"/>
+    </linearGradient>
+    <linearGradient id="pinkSuit" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe4f0"/>
+      <stop offset=".55" stop-color="#f6a9c9"/>
+      <stop offset="1" stop-color="#e887b4"/>
+    </linearGradient>
+    <linearGradient id="blueSuit" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#effbff"/>
+      <stop offset=".55" stop-color="#9bd4f3"/>
+      <stop offset="1" stop-color="#67afd9"/>
+    </linearGradient>
+    <linearGradient id="pinkFabric" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff0f7"/>
+      <stop offset=".48" stop-color="#f7a9cb"/>
+      <stop offset="1" stop-color="#dff4ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#3d6e8e" flood-opacity=".22"/>
+    </filter>
+    <pattern id="plaid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <rect width="42" height="42" fill="#f8b5d0"/>
+      <path d="M0 12h42M0 30h42" stroke="#fff" stroke-opacity=".36" stroke-width="5"/>
+      <path d="M12 0v42M30 0v42" stroke="#6ab8e5" stroke-opacity=".42" stroke-width="5"/>
+      <path d="M0 21h42M21 0v42" stroke="#d876a5" stroke-opacity=".28" stroke-width="2"/>
+    </pattern>
+    <g id="crest">
+      <path d="M0-21c11 0 18 8 18 18 0 15-18 24-18 24S-18 12-18-3C-18-13-11-21 0-21Z" fill="none" stroke="#6b7d8f" stroke-width="3"/>
+      <path d="M-8-2h16M0-10v24" stroke="#6b7d8f" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="1100" height="1000" fill="url(#blueBg)" opacity=".92"/>
+  <path d="M250-90C450 112 470 270 382 520 306 736 372 912 578 1098H1100V-90Z" fill="#ffffff" opacity=".22"/>
+  <path d="M386-40C190 242 204 474 426 656 610 806 700 916 678 1040H1100V-40Z" fill="#ffffff" opacity=".18"/>
+  <path d="M420-20C278 180 284 376 444 526c178 168 248 286 214 504" fill="none" stroke="#5aa7d1" stroke-opacity=".35" stroke-width="22"/>
+
+  <path d="M0 792c128-82 258-102 392-60 146 46 242 44 388-58 108-76 214-86 320-44v370H0Z" fill="url(#pinkFabric)" opacity=".86"/>
+  <path d="M104 894c180-112 316-122 486-42 154 72 306 60 510-82v230H104Z" fill="#dff4ff" opacity=".78"/>
+  <path d="M0 956c232-114 448-130 690-58 176 52 284 32 410-70v172H0Z" fill="#ffffff" opacity=".46"/>
+
+  <g filter="url(#shadow)">
+    <path d="M516 190c-18-18-18-46 0-64 18-18 47-18 65 0 18 18 18 46 0 64 18 8 28 24 28 42H488c0-18 10-34 28-42Z" fill="#d9d2ca"/>
+    <path d="M532 102h33v44h-33z" fill="#c7bdb4"/>
+    <circle cx="548" cy="84" r="34" fill="#eee8df"/>
+    <path d="M517 74h62M520 92h56" stroke="#7d8791" stroke-width="8" stroke-linecap="round"/>
+    <path d="M474 232c40-64 108-64 148 0l56 116-56 34v286H474V382l-56-34 56-116Z" fill="#fff7fb"/>
+    <path d="M454 288c54-66 134-66 188 0l-24 270H478l-24-270Z" fill="url(#pinkSuit)"/>
+    <path d="M548 288v430" stroke="#fff" stroke-opacity=".45" stroke-width="8"/>
+    <path d="M496 330h104" stroke="#fff" stroke-width="12"/>
+    <path d="M518 308 474 668M578 308l44 360" stroke="#e58cb7" stroke-width="7" opacity=".9"/>
+    <path d="M490 454h116" stroke="#c985a5" stroke-opacity=".44" stroke-width="7"/>
+    <path d="M462 666h172l34 212H430l32-212Z" fill="url(#plaid)"/>
+    <path d="M428 668h240" stroke="#d985aa" stroke-width="9"/>
+    <circle cx="614" cy="486" r="8" fill="#fff"/>
+    <circle cx="614" cy="544" r="8" fill="#fff"/>
+    <use href="#crest" transform="translate(594 404) scale(.8)"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M822 240c-16-16-16-40 0-56 16-16 42-16 58 0 16 16 16 40 0 56 16 8 25 22 25 38H797c0-16 9-30 25-38Z" fill="#d9d2ca"/>
+    <path d="M836 164h30v38h-30z" fill="#c7bdb4"/>
+    <circle cx="851" cy="146" r="30" fill="#eee8df"/>
+    <path d="M823 138h56M826 154h50" stroke="#7d8791" stroke-width="7" stroke-linecap="round"/>
+    <path d="M774 278c34-56 120-56 154 0l46 104-46 28v282H774V410l-46-28 46-104Z" fill="#fff"/>
+    <path d="M758 330c44-58 144-58 188 0l-22 282H780l-22-282Z" fill="url(#blueSuit)"/>
+    <path d="M852 330v388" stroke="#fff" stroke-opacity=".45" stroke-width="7"/>
+    <path d="M802 374h98" stroke="#fff" stroke-width="11"/>
+    <path d="M822 344 780 694M884 344l40 350" stroke="#70aed1" stroke-width="7"/>
+    <circle cx="914" cy="484" r="7" fill="#fff"/>
+    <circle cx="914" cy="540" r="7" fill="#fff"/>
+    <path d="M772 692h162l20 184H752l20-184Z" fill="#78bde3"/>
+    <use href="#crest" transform="translate(894 448) scale(.72)"/>
+  </g>
+
+  <path d="M54 690c46-78 92-104 138-78 54 30 50 114-10 252" fill="none" stroke="#f7a9cb" stroke-opacity=".38" stroke-width="3"/>
+  <path d="M78 642c40 28 76 28 108 0" fill="none" stroke="#f7a9cb" stroke-opacity=".34" stroke-width="3"/>
+  <path d="M64 860c78-34 122-34 188 0" fill="none" stroke="#f7a9cb" stroke-opacity=".34" stroke-width="3"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Medical and service uniform</title>
+  <desc id="desc">Illustration of scrubs and workwear uniforms.</desc>
+  <rect width="1200" height="900" fill="#fff3f8"/>
+  <rect x="126" y="102" width="948" height="680" rx="34" fill="#fff" opacity=".76"/>
+  <path d="M352 206h220l58 116-56 28v328H350V350l-56-28 58-116Z" fill="#2f91c7"/>
+  <path d="M408 206c18 42 88 42 106 0" fill="none" stroke="#ffffff" stroke-width="16"/>
+  <path d="M462 342v336" stroke="#ffffff" stroke-opacity=".35" stroke-width="10"/>
+  <path d="M394 430h62" stroke="#ffffff" stroke-width="12"/>
+  <path d="M700 226h170l62 452H638l62-452Z" fill="#d76595"/>
+  <path d="M700 226h170" stroke="#e7a94d" stroke-width="16"/>
+  <path d="M716 330h138" stroke="#ffffff" stroke-opacity=".42" stroke-width="10"/>
+  <circle cx="238" cy="220" r="38" fill="#2f77ba" opacity=".55"/>
+  <circle cx="986" cy="236" r="72" fill="#dff4ff" opacity=".9"/>
+</svg>

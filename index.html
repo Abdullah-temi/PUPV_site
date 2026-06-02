@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="PUPV, Perfect Uniform Production Ventures, creates professional uniforms, custom fashion pieces, native wear, office suits, abayas, tailoring, and quality finishing."
+    >
+    <title>PUPV | Perfect Uniform Production Ventures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <script>
+      const savedTheme = localStorage.getItem("pupv-theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
+    </script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="PUPV home">
+        <img class="brand-logo" src="assets/pupv-logo.jpeg" alt="PUPV logo">
+      </a>
+
+      <nav class="main-nav" id="site-nav" data-nav aria-label="Main navigation">
+        <a class="is-active" href="#top">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#portfolio">Collections</a>
+        <a href="#services">Services</a>
+        <a href="#process">Our Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="#contact">
+        <span>Get in touch</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M5 12h13"></path>
+          <path d="m13 6 6 6-6 6"></path>
+        </svg>
+      </a>
+
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+        <svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path>
+        </svg>
+      </button>
+
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/pastel-uniform-hero.svg" alt="">
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-brand" id="hero-title">PUPV</p>
+          <p class="hero-name">Perfect Uniform Production Ventures</p>
+          <div class="hero-divider" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 64 24">
+              <path d="M30 12C20 2 10 2 4 12c6 10 16 10 26 0Zm4 0c10-10 20-10 26 0-6 10-16 10-26 0Z"></path>
+              <circle cx="32" cy="12" r="3"></circle>
+            </svg>
+            <span></span>
+          </div>
+          <p class="motto">A Symbol Of Quality</p>
+          <p class="hero-text">
+            Crafting uniforms, abayas, native wear, office suits, and fashionable
+            dresses that reflect identity, elegance, and excellence.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#portfolio">
+              <span>Explore collections</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h13"></path>
+                <path d="m13 6 6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="button button-secondary" href="#about">About us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip" aria-label="PUPV highlights">
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 48">
+            <path d="M12 8h22c6 0 8 5 5 10L26 40H4l13-22c3-5 1-10-5-10Z"></path>
+            <path d="M18 40 32 16"></path>
+            <path d="M9 35h18"></path>
+          </svg>
+          <div>
+            <strong>Premium fabrics</strong>
+            <span>Carefully selected for comfort and durability.</span>
+          </div>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 48">
+            <path d="M8 36h32"></path>
+            <path d="M14 36V18h20v18"></path>
+            <path d="M18 18V9h12v9"></path>
+            <path d="M22 25h4"></path>
+            <path d="M34 12h6v10"></path>
+          </svg>
+          <div>
+            <strong>Expert craftsmanship</strong>
+            <span>Precision stitching, clean seams, perfect finish.</span>
+          </div>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 48">
+            <path d="M24 5 29 10l7-1 3 7 6 4-3 7 1 7-7 3-4 6-8-3-8 3-4-6-7-3 1-7-3-7 6-4 3-7 7 1 5-5Z"></path>
+            <path d="m16 25 5 5 11-12"></path>
+          </svg>
+          <div>
+            <strong>Quality assured</strong>
+            <span>Every piece meets our high standards.</span>
+          </div>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 48 48">
+            <path d="M24 8c5 0 8 3 8 7l7 4-5 20H14L9 19l7-4c0-4 3-7 8-7Z"></path>
+            <path d="M18 15c2 4 10 4 12 0"></path>
+          </svg>
+          <div>
+            <strong>Design that defines</strong>
+            <span>Modern designs that make a lasting impression.</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-pad about" id="about" aria-labelledby="about-title">
+        <div class="section-shell about-layout">
+          <div>
+            <p class="eyebrow">About PUPV</p>
+            <h1 id="about-title">Elegant pieces made for identity, confidence, and quality.</h1>
+          </div>
+          <div class="about-copy">
+            <p>
+              PUPV creates uniforms and custom fashion pieces with attention to fit,
+              fabric, finishing, and presentation. Every style is approached with the
+              care expected from a brand built around quality.
+            </p>
+            <p>
+              From school uniforms and office suits to abayas, native wear, dresses,
+              and service wear, the goal is simple: garments that look polished and
+              represent the wearer beautifully.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad portfolio catalogue" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-shell">
+          <div class="section-heading centered">
+            <p class="eyebrow">Collections</p>
+            <h1 id="portfolio-title">Fashion pieces and uniforms PUPV can create.</h1>
+            <p>
+              A soft catalogue for abayas, office suits, native wear, uniforms, dresses,
+              and fashion-ready pieces. Replace these illustrations with real PUPV photos
+              when the collections are ready.
+            </p>
+          </div>
+
+          <div class="portfolio-grid">
+            <figure>
+              <img src="assets/abaya-catalogue.svg" alt="Beautiful abaya fashion illustration">
+              <figcaption>
+                <strong>Beautiful abayas</strong>
+                <span>Elegant modestwear, flowing cuts, neat finishing</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/office-suits.svg" alt="General office suits fashion illustration">
+              <figcaption>
+                <strong>General office suits</strong>
+                <span>Blazers, skirts, trousers, shirts, and smart workwear</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/native-wears.svg" alt="Native wear fashion illustration">
+              <figcaption>
+                <strong>Native wears</strong>
+                <span>Structured traditional outfits with modern finishing</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/fashionable-dresses.svg" alt="Fashionable dresses illustration">
+              <figcaption>
+                <strong>Fashionable dresses</strong>
+                <span>Occasion dresses, smart casual pieces, and custom styles</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/school-uniform.svg" alt="School uniform illustration">
+              <figcaption>
+                <strong>School uniforms</strong>
+                <span>Shirts, skirts, trousers, pinafores, housewear</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/corporate-uniform.svg" alt="Corporate uniform illustration">
+              <figcaption>
+                <strong>Corporate wear</strong>
+                <span>Office shirts, jackets, branded staff outfits</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/medical-uniform.svg" alt="Medical scrub uniform illustration">
+              <figcaption>
+                <strong>Medical and service wear</strong>
+                <span>Scrubs, aprons, hospitality and workwear pieces</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad services" id="services" aria-labelledby="services-title">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">Services</p>
+            <h1 id="services-title">Tailored uniforms with a fashion-house eye.</h1>
+            <p>
+              PUPV blends tailoring detail with reliable uniform production, giving every
+              garment a neat fit, balanced proportion, and professional finish.
+            </p>
+          </div>
+
+          <div class="service-grid" data-services></div>
+        </div>
+      </section>
+
+      <section class="section-pad process" id="process" aria-labelledby="process-title">
+        <div class="section-shell">
+          <div class="section-heading centered">
+            <p class="eyebrow">Our process</p>
+            <h1 id="process-title">A calm process from concept to final press.</h1>
+          </div>
+
+          <ol class="process-list">
+            <li>
+              <span>01</span>
+              <strong>Style consultation</strong>
+              <p>Share the uniform type, quantity, fabric preference, colors, brand details, and deadline.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <strong>Measurements and sample</strong>
+              <p>PUPV confirms sizing, drafts the pattern, and can prepare a sample for approval.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <strong>Production and finishing</strong>
+              <p>Garments are cut, sewn, inspected, pressed, and packaged for pickup or delivery.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section-pad contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-layout">
+          <div>
+            <p class="eyebrow">Contact PUPV</p>
+            <h1 id="contact-title">Ready to discuss uniforms or custom fashion?</h1>
+            <p class="section-text">
+              Call, send a WhatsApp message, or visit PUPV to ask about uniforms,
+              abayas, native wear, office suits, dresses, measurements, and custom orders.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <a class="contact-row" href="tel:+2348032002080">
+              <span aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.65 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.22a2 2 0 0 1 2.11-.45c.91.3 1.85.52 2.81.65A2 2 0 0 1 22 16.92Z"></path></svg>
+              </span>
+              <strong>08032002080</strong>
+              <small>Tap to call</small>
+            </a>
+            <a class="contact-row" href="https://wa.me/2348032002080">
+              <span aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20.52 3.48A11.8 11.8 0 0 0 2.2 17.73L1 23l5.39-1.16A11.8 11.8 0 0 0 20.52 3.48Z"></path><path d="M8 9.5c.45 2.2 2.28 4.05 4.5 4.5l1.5-1.15 2.25.62.25 2.15c-.74.5-1.68.78-2.78.66-3.38-.36-6.64-3.62-7-7C6.6 8.18 6.88 7.24 7.38 6.5l2.15.25.62 2.25Z"></path></svg>
+              </span>
+              <strong>WhatsApp PUPV</strong>
+              <small>Message 08032002080</small>
+            </a>
+            <a class="contact-row" href="https://www.google.com/maps/search/?api=1&query=4%2C%20Ajibola_Oluwatoyin%20street%20Eyita-Ojokoro%2C%20Ikorodu%2C%20Lagos">
+              <span aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s7-5.16 7-12a7 7 0 0 0-14 0c0 6.84 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>
+              </span>
+              <strong>4, Ajibola_Oluwatoyin street, Eyita-Ojokoro</strong>
+              <small>Ikorodu, Lagos</small>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section-pad" aria-labelledby="faq-title">
+        <div class="section-shell faq-layout">
+          <div>
+            <p class="eyebrow">Quick answers</p>
+            <h1 id="faq-title">Questions visitors may ask.</h1>
+          </div>
+
+          <div class="faq-list" data-faq></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/pupv-logo.jpeg" alt="PUPV logo">
+        <p><strong>PUPV</strong> Perfect Uniform Production Ventures<br><span>A Symbol of Quality</span></p>
+      </div>
+      <p>08032002080 · 4, Ajibola_Oluwatoyin street, Eyita-Ojokoro, Ikorodu, Lagos</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

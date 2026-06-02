@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Corporate uniform</title>
+  <desc id="desc">Illustration of corporate staff uniform jackets.</desc>
+  <rect width="1200" height="900" fill="#dff4ff"/>
+  <rect x="110" y="94" width="980" height="690" rx="34" fill="#ffffff" opacity=".86"/>
+  <circle cx="980" cy="188" r="96" fill="#ffe1ee" opacity=".9"/>
+  <path d="M300 228h244l74 454H226l74-454Z" fill="#101216"/>
+  <path d="M422 228 352 682M422 228l70 454" stroke="#ffffff" stroke-width="18"/>
+  <path d="M352 268h140" stroke="#2f91c7" stroke-width="20"/>
+  <path d="M676 248h220l68 434H608l68-434Z" fill="#2f91c7"/>
+  <path d="M786 248 724 682M786 248l62 434" stroke="#ffffff" stroke-width="16"/>
+  <path d="M720 296h132" stroke="#d76595" stroke-width="18"/>
+  <path d="M282 730h684" stroke="#101216" stroke-opacity=".2" stroke-width="26" stroke-linecap="round"/>
+</svg>
